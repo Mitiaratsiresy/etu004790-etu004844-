@@ -22,7 +22,7 @@
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
 | 1 |ANDRIANAIVO | Sambatriniaina Shania|ETU004844 | shanisazoandrianshanisazo@gmail.com |Shania-ctr/shanisazoandrianshanisazo@gmail.com |
-| 2 |RATSIRESY   | Aromitia Fandresena|ETU004790 | mitiaratsiresy@gmail.com|Mitiaratsiresy/shanisazoandrianshanisazo@gmail.com |
+| 2 |RATSIRESY   | Aromitia Fandresena|ETU004790 | mitiaratsiresy@gmail.com|Mitiaratsiresy/mitiaratsiresy@gmail.com |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -34,7 +34,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Aromitia| | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Aromitia| IA | en cours | dada41f Creation de layout, header, footer
+ |
 | 1 | Table `categorie`, menu issu de la base |Aromitia | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie |Aromitia | | | |
 | 3 | Fiche produit | |Aromitia | | |
@@ -52,7 +53,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+| 1/12/2026 | 15:10 | 16:20 | Aromitia | 0 | Installation de flightPHP, fonction page() | routes.php, ShopController.php, index.php, layout.php, patials| `routes.php`, `ShopController.php`, `layout.php` | partiel |
 | | | | | | | | | |
 | | | | | | | | | |
 
