@@ -152,10 +152,10 @@ git shortlog -sne --all
 
 | Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
 |---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | Parce que les chemins sans / dépendent de la page où on se trouve. Avec /assets/, le navigateur cherche directement les fichiers depuis la racine du site, peu importe la page.| |
-| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | Pour éviter les injections SQL et aussi pour séparer les données de la requête. Comme ça, l'identifiant est envoyé séparément et ne peut pas modifier la requête SQL.| |
-| Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? |Parce que supprimer un produit modifie les données dans la base. POST permet d'envoyer une demande de suppression, alors qu'un simple lien GET sert normalement à accéder à une page. | |
-| Quelle partie du code a été la plus difficile à écrire, et pourquoi ? |La partie la plus difficile pour moi est la gestion des routes et des données, parce qu'il faut comprendre comment récupérer les informations, les envoyer au modèle et les afficher dans la vue. | |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | Parce que les chemins sans / dépendent de la page où on se trouve. Avec /assets/, le navigateur cherche directement les fichiers depuis la racine du site, peu importe la page.| Un chemin relatif casse dès qu'on est sur une URL à plusieurs segments (ex. /produit/5). Le / initial garantit que le CSS, le JS et les images pointent toujours vers /assets/.... |
+| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | Pour éviter les injections SQL et aussi pour séparer les données de la requête. Comme ça, l'identifiant est envoyé séparément et ne peut pas modifier la requête SQL.| Elle empêche qu'une valeur malveillante modifie la structure SQL et évite les erreurs de syntaxe ou de typage liées aux guillemets et échappements. |
+| Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? |Parce que supprimer un produit modifie les données dans la base. POST permet d'envoyer une demande de suppression, alors qu'un simple lien GET sert normalement à accéder à une page. | Un lien GET peut être déclenché par un simple chargement de page, un préchargement ou un clic accidentel, ce qui risquerait de supprimer des données sans action explicite.|
+| Quelle partie du code a été la plus difficile à écrire, et pourquoi ? |La partie la plus difficile pour moi est la gestion des routes et des données, parce qu'il faut comprendre comment récupérer les informations, les envoyer au modèle et les afficher dans la vue. | Faire communiquer proprement les contrôleurs, les requêtes SQL et les vues (notamment le layout et les variables passées) sans casser les chemins ni provoquer d'erreurs.|
 
 ---
 
