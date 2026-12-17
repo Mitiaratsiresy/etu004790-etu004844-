@@ -3,6 +3,7 @@
 namespace app\controllers;
 
 use Flight;
+use app\models\Categorie;
 
 class ShopController
     {
@@ -18,6 +19,8 @@ class ShopController
 
         public function home()
         {
-            $this->page('home', [], 'Accueil');
+            $categories = Categorie::getAll(Flight::db());
+
+            $this->page('home', ['categories' => $categories], 'Accueil');
         }
     }

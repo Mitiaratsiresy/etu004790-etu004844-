@@ -23,7 +23,7 @@
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Aromitia | Shania | terminé | `dada41f` |
-| 1 | Table `categorie`, menu issu de la base | Aromitia | Shania | à faire | |
+| 1 | Table `categorie`, menu issu de la base | Aromitia | Shania | terminé | |
 | 2 | Table `produit`, liste des produits d'une catégorie | Aromitia | Shania | à faire | |
 | 3 | Fiche produit | Aromitia | Shania | à faire | |
 | 4 | Backoffice : ajout et liste | Shania | Aromitia | à faire | |
@@ -35,11 +35,13 @@
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat |
 |---|---|---|---|---|---|---|---|---|
-| 15/12/2026 | 16:03 | Non relevée | Aromitia Fandresena RATSIRESY | 0 | Installation de FlightPHP et mise en place du layout, du header et du footer. | `routes.php`, `ShopController.php`, `index.php`, `layout.php`, fichiers partiels | `dada41f` | Partiel |
+| 15/12/2026 | 16:03 | Non relevée | Aromitia Fandresena RATSIRESY | 0 | Installation de FlightPHP et mise en place du layout, du header et du footer. | `routes.php`, `ShopController.php`, `index.php`, `layout.php`, fichiers partiels | `dada41f` | OK |
 | 15/12/2026 | 16:06 | Non relevée | Shania Sambatriniaina ANDRIANAIVO | Organisation | Remplissage du TODO du projet. | À confirmer | `23cfe88` | OK |
 | 15/12/2026 | 16:09 | Non relevée | Shania Sambatriniaina ANDRIANAIVO | Organisation | Fusion de la branche distante `main` avec la branche locale. | Fusion Git | `f979889` | OK |
 | 15/12/2026 | 16:42 | Non relevée | Aromitia Fandresena RATSIRESY | Journal | Mise à jour du journal de travail. | `JOURNAL-DE-TRAVAIL.md` | `ca78694` | OK |
 | 15/12/2026 | 16:52 | Non relevée | Aromitia Fandresena RATSIRESY | Journal | Nouvelle mise à jour du journal de travail. | `JOURNAL-DE-TRAVAIL.md` | `b424f25` | OK |
+| 17/12/2026 | 19:00 | 19:20 | Aromitia Fandresena RATSIRESY | 0 | Correction des pages pour montrer le css | `index.php` | `` | OK |
+| 17/12/2026 | 19:25 | 20:18 | Aromitia Fandresena RATSIRESY | 1 | Création de Categorie.php | `Categorie.php`, `index.php` | `` | OK |
 
 ## 4. Journal des prompts (usage d'une IA)
 
@@ -110,6 +112,7 @@ pourquoi le css ne s'affiche pas?
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée |
 |---|---|---|---|---|---|---|
 | 15/12/2026 | Shania | Git / organisation | `fatal: pas dans un répertoire git` | Les commandes `git config` ont été exécutées en dehors du dossier du dépôt Git. | Se placer dans le dossier du projet avant d'exécuter les commandes Git. | IA |
+| 15/12/2026 | Aromitia | 0 | le css | La page ne chargeait pas `layout.php` | permettre à index.php de charger la page | IA |
 
 ## 6. Contribution et compréhension
 
@@ -124,7 +127,7 @@ git shortlog -sne --all
 | Membre | Nombre de commits visibles | Part estimée du travail (%) | Parties réalisées |
 |---|---:|---|---|
 | Shania Sambatriniaina ANDRIANAIVO | 2 | À estimer | Remplissage du TODO et fusion Git |
-| Aromitia Fandresena RATSIRESY | 3 | À estimer | Mise en place du layout, du header, du footer et mises à jour du journal |
+| Aromitia Fandresena RATSIRESY | 4 | À estimer | Mise en place du layout, du header, du footer et mises à jour du journal |
 
 ### Questions de compréhension
 
@@ -140,7 +143,7 @@ git shortlog -sne --all
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
 | 0 | Oui | Vérifier une dernière fois le fonctionnement du layout, du header, du footer et des chemins `/assets`. |
-| 1 | Non | Créer la table `categorie` et afficher le menu à partir de la base de données. |
+| 1 | Oui | Créer la table `categorie` et afficher le menu à partir de la base de données. |
 | 2 | Non | Créer la table `produit` et afficher les produits par catégorie. |
 | 3 | Non | Créer la fiche détaillée d'un produit. |
 | 4 | Non | Ajouter des produits depuis le backoffice et afficher la liste. |

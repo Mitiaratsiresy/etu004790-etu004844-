@@ -1,6 +1,7 @@
 <?php
 require __DIR__ . '/../vendor/autoload.php';
 require_once __DIR__ . '/../app/controllers/ShopController.php';
+require_once __DIR__ . '/../app/models/Categorie.php';
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -12,6 +13,11 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
 Flight::route('/', function () {
     $controller = new \app\controllers\ShopController();
     $controller->home();
+});
+
+Flight::route('/categorie/@id', function ($id) {
+    $controller = new \app\controllers\ShopController();
+    $controller->categorie((int) $id);
 });
 
 Flight::start();
