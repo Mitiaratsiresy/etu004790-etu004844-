@@ -19,5 +19,5 @@ Flight::register('mysql', PDO::class, [
     [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC],
 ]);
 
-Flight::route('GET /', [ShopController::class, 'home']);
+
 

@@ -72,11 +72,38 @@ voici les trucs commit complete le todo mtn avec ce que tu as la mtn et on a fin
 
 Les autres questions posées à une IA pendant le TD doivent être ajoutées ici avec leur texte exact, leur auteur et leur étape concernée. Il faut les recopier depuis l'historique des conversations : ne pas les reconstituer de mémoire.
 
+### Prompt n° 2
+
+- **Date et heure :** 17/12/2026, 19:10
+- **Auteur :** RATSIRESY Aromitia Fandresena 
+- **Outil et modèle :** Claude
+- **Étape concernée :** 0
+- **Objectif visé :** Comprendre pourquoi le css ne marche pas
+
+**Prompt envoyé :**
+
+```text
+pourquoi le css ne s'affiche pas?
+```
+
+**Réponse de l'IA (résumé en 2 à 5 lignes) :**
+
+> Le CSS ne s’affichait pas parce que les liens vers les feuilles de style ne correspondaient pas correctement aux fichiers du projet. Il fallait vérifier que la page chargeait bien le layout contenant les balises `<link>` et que les chemins `/assets/css/...` étaient accessibles depuis le serveur.
+
+**Utilisation de la réponse :** utilisée après vérification.
+
+- **Modifications faites par l'étudiant et raison :** Vérification des liens CSS dans `layout.php`, des fichiers présents dans `public/assets/css` et des chemins utilisés par le navigateur.
+- **Vérification :** Test d’ouverture de la feuille de style depuis le serveur local et actualisation de la page.
+- **Fichier(s) concernés :** `app/views/layout.php`, `public/index.php`, `public/assets/css`.
+- **Explication personnelle :** Les fichiers CSS existaient, mais leur chargement devait être confirmé dans la page rendue et les chemins vers `assets` devaient être correctement configurés.
+
 ### Récapitulatif des prompts
 
 | N° | Auteur | Étape | Utilisation | Commit |
 |---|---|---|---|---|
 | 1 | Shania | Organisation du journal | Utilisée après modification | À renseigner |
+| 2 | Aromitia | 0 | Compréhension du pourquoi le css ne marche pas| après vérification |
+
 
 ## 5. Difficultés rencontrées
 
@@ -123,13 +150,13 @@ git shortlog -sne --all
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé).
+- [x] Le dépôt est accessible à l'enseignant (public ou accès accordé).
 - [x] Le lien du dépôt est renseigné.
 - [x] Le hash du dernier commit connu est renseigné.
 - [x] Les deux membres ont des commits visibles à leur nom.
 - [ ] Les messages de commit suivent le format `[etape-N] description courte`.
 - [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test.
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`.
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`.
 - [ ] Les sections 2, 3, 4 et 6 sont vérifiées et complétées.
 - [ ] Chaque prompt IA utilisé pendant le TD figure dans la section 4, avec son auteur.
 - [x] La ligne d'exemple du journal a été supprimée.
