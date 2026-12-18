@@ -2,6 +2,7 @@
 require __DIR__ . '/../vendor/autoload.php';
 require_once __DIR__ . '/../app/controllers/ShopController.php';
 require_once __DIR__ . '/../app/models/Categorie.php';
+require_once __DIR__ . '/../app/models/Produit.php';
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -19,5 +20,6 @@ Flight::route('/categorie/@id', function ($id) {
     $controller = new \app\controllers\ShopController();
     $controller->categorie((int) $id);
 });
+
 
 Flight::start();

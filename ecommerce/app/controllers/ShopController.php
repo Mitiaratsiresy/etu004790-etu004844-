@@ -4,6 +4,7 @@ namespace app\controllers;
 
 use Flight;
 use app\models\Categorie;
+use app\models\Produit;
 
 class ShopController
     {
@@ -22,5 +23,31 @@ class ShopController
             $categories = Categorie::getAll(Flight::db());
 
             $this->page('home', ['categories' => $categories], 'Accueil');
+        }
+
+        public function categorie(int $id)
+        {
+            $categorieCourante = null;
+
+            $categories = Categorie::getAll(Flight::db());
+            $produits = Produit::produitsParCategorie(Flight::db(), $id);
+
+            foreach ($categories as $categorie) {
+                if ((int) $categorie['id'] === $id) {
+                    $categorieCourante = $categorie;
+                    break;
+                }
+            }
+
+            if ($categorieCourante === null) {
+                Flight::notFound();
+                return;
+            }
+
+            $this->page('produits', [
+                'categories' => $categories,
+                'categorie' => $categorieCourante,
+                'produits' => $produits
+            ], $categorieCourante['nom']);
         }
     }
