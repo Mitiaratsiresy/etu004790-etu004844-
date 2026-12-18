@@ -50,4 +50,20 @@ class ShopController
                 'produits' => $produits
             ], $categorieCourante['nom']);
         }
+
+        public function produit(int $id)
+        {
+            $categories = Categorie::getAll(Flight::db());
+            $produit = Produit::fiche_produit(Flight::db(), $id);
+
+            if ($produit == null) {
+                Flight::notFound();
+                return;
+            }
+
+            $this->page('fiche', [
+                'categories' => $categories,
+                'produit' => $produit
+            ], $produit['nom']);
+        }
     }

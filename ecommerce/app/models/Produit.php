@@ -14,4 +14,13 @@ class Produit
         $stmt->execute([$categorieId]);
         return $stmt->fetchAll();
     }
+
+    public static function fiche_produit(PDO $pdo, int $id): ?array
+    {
+        $stmt = $pdo->prepare('SELECT * FROM produit WHERE id = ?');
+        $stmt->execute([$id]);
+        $produit = $stmt->fetch();
+
+        return $produit ?: null;
+    }
 }

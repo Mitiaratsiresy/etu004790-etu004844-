@@ -18,7 +18,7 @@
                             <div class="thumb">
                                 <div class="hover-content">
                                     <ul>
-                                        <li><a href="/produit/<?=$produit['id']; ?>"><i class="fa fa-eye"></i></a></li>
+                                        <li><a href="/produit/<?php echo (int) $produit['id']; ?>"><i class="fa fa-eye"></i></a></li>
                                     </ul>
                                 </div>
                                 <img src="/assets/images/<?= $produit['photo']; ?>" alt="">

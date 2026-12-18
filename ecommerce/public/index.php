@@ -21,5 +21,10 @@ Flight::route('/categorie/@id', function ($id) {
     $controller->categorie((int) $id);
 });
 
+Flight::route('/produit/@id:[0-9]+', function ($id) {
+    $controller = new \app\controllers\ShopController();
+    $controller->produit((int) $id);
+});
+
 
 Flight::start();
